@@ -1,0 +1,3 @@
+Since AI can write code, it does seem conflicting to still study computer science. However, writing the lines of code is only a fraction of why I chose this major. AI can generate code and can streamline my production, but I still am responsible for designing the architecture, determining how everything connects, and deciding what actually needs to be built.
+
+AI also can make mistakes. If it writes a security flaw or code that crashes from too many people using it, I'd need to understand how the system works so I could troubleshoot it. I wouldn't be able to hold AI accountable if it causes accidents within my company. My job would be to own the entirety of my work an make sure it functions as expected.
